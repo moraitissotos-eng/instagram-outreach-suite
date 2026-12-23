@@ -1,2 +1,2 @@
-19388f5d0a7f2e78349fc44ae8fc7b5a62feb601a72c301fffddba122ac63d33  Instagram-Outreach-Suite-Install.zip
-05ca2b5d78898e92413a41fb45a50808999536477b3cac8c9b1f598c986f118f  Instagram-Outreach-Suite-Update.zip
+cfacb0699706aff304390d4b12577b5ee483702cf8d818e0c1244ce9f5c94c70  Instagram-Outreach-Suite-Install.zip
+6db83fa5be7b0b9c5d230d38d128bacd471497a94eea306f691fe911ca5630f6  Instagram-Outreach-Suite-Update.zip
